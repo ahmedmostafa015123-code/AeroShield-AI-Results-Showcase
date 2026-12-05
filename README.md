@@ -30,4 +30,5 @@ The charts below demonstrate the AI-driven budget allocation across three target
 * 🔵 **Blue Pins (Mountain Windbreaks):** Deployed at high-elevation ridges and narrow passes to disrupt high-velocity dust plumes.
 * 🟢 **Green Pins (Urban Green Belts):** Placed in high-noise urban corridors to act simultaneously as particulate filters and acoustic barriers.# AeroShield-AI-Results-Showcase
 Interactive Maps, Geospatial Analytics, and Priority Site Datasets for AeroShield AI (Saudi Arabia).
-https://ahmedmostafa015123-code.github.io/AeroShield-AI-Results-Showcase/Riyadh_Tuwaiq_Full_Interactive_Map.html
+Riyadh ==> https://ahmedmostafa015123-code.github.io/AeroShield-AI-Results-Showcase/Riyadh_Tuwaiq_Full_Interactive_Map.html
+Hail ==> https://ahmedmostafa015123-code.github.io/AeroShield-AI-Results-Showcase/Hail_Aja_Salma_Full_Interactive_Map.html
